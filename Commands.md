@@ -13,3 +13,4 @@ pip freeze > requirements.txt
 
 docker ... ... ... -network host ... ... - to see in browser
 
+pip install selenium
