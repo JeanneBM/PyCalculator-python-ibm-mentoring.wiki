@@ -30,5 +30,11 @@ https://www.google.com/search?channel=fs&client=ubuntu&q=python+code+coverage
 https://coveralls.io/builds/22802834
 
 
+
+
+
+
+
 https://flask.palletsprojects.com/en/1.1.x/testing/
+
 https://nordicapis.com/10-best-practices-for-naming-api-endpoints/
