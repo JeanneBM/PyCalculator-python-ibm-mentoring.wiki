@@ -29,11 +29,7 @@ https://www.google.com/search?channel=fs&client=ubuntu&q=python+code+coverage
 
 https://coveralls.io/builds/22802834
 
-
-
-
-
-
+17.05.2021
 
 https://flask.palletsprojects.com/en/1.1.x/testing/
 
